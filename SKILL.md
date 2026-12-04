@@ -7,6 +7,14 @@ description: Use when designing, implementing, refactoring, or reviewing process
 
 In a single-user AI-agent workflow, identify work repeated with input size, iteration count, accumulated state, or concurrency. For those paths, trace the repeated operations before deciding whether correction or measurement is needed.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | 反復処理の実行経路を設計する |
+| 実装 | 反復処理を実装・改修する |
+| レビュー | 反復処理の実行コストをレビューする |
+
 ## Examine the whole repeated path
 
 1. Identify the actual entry point, one unit of useful work, the expected workload, and the factors that multiply repetitions.
